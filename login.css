@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(login/9126.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-container{
+    width: 300px;
+    border: 2px solid white;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0px 0px 20px 5px rgb(95, 93, 93);    
+    background-color: transparent;
+    padding: 40px 30px;
+    border-radius: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(0, 255, 55);
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+}
+.input-group{
+    margin-bottom: 20px;
+}
+.input-group label{
+    color: white;
+    display: block;
+    margin-bottom: 6px;
+    font-size: 18px;
+    text-transform: capitalize;
+    letter-spacing: 0.4px;
+    font-weight: 600;
+}
+.input-group input{
+    width: 100%;
+    padding: 8px;
+    font-size: 15px;
+    border-radius: 5px;
+    letter-spacing: 0.5px;
+    border: 2px solid white;
+    background-color: transparent;
+}
+.input-group input::placeholder{
+    color: white;
+}
+.input-group input:focus{
+    outline: none;
+}
+.btn-group{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.btn-group button,
+.btn-group .home-btn{
+    padding: 10px;
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    width: 100%;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 20px;
+    font-family: cambria;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+.btn-group button:hover,
+.btn-group .home-btn:hover{
+    background-color: blue;
+}
+.forget-pass{
+    text-align: center;
+    margin-top: 12px;
+}
+.forget-pass a{
+    color: #00fffb;
+    text-decoration: none;
+}
+.forget-pass a:hover{
+    color: rgb(253, 100, 100);
+    text-decoration: underline;
+}
+
+@media (max-width: 750px){
+    body{
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+    }
+    .btn-group{
+        flex-direction: column;
+    }
+    .btn-group button,
+    .btn-group .home-btn{
+        width: 100%;
+    }
+
+}

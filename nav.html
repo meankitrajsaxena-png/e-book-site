@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>E-book site</title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    </head>
+    <body>
+        <div class="upper"></div>
+        <nav>
+            <div class="logo">
+                <img src="books/1.png" height="80px" width="100%" alt="" />
+            </div>
+            <input type="checkbox" id="click" />
+            <label for="click" class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <ul>
+                <li>
+                    <a href="#home" class="active"><i class="fa-solid fa-home"></i> home</a>
+                </li>
+                <li>
+                    <a href="#about"><i class="fa-solid fa-address-book"></i> About</a>
+                </li>
+                <li>
+                    <a href="#contact"><i class="fa-solid fa-phone-volume"></i> contact</a>
+                </li>
+                <li>
+                    <a href="#library"><i class="fa-solid fa-book-open-reader"></i> library</a>
+                </li>
+                <li>
+                    <a href="#publication"><i class="fa-solid fa-print"></i> publication</a>
+                </li>
+                <li>
+                    <a href=""><i class="fa-solid fa-cart-shopping"></i> stores</a>
+                </li>
+            </ul>
+        </nav>
+        <section class="section">
+            <p class="para"><span>E</span>book site</p>
+        </section>
+
+        <!----------------------        SEARCH BAR          ------------------------->
+
+
+        <div class="move">
+            <div class="button-bar">
+                <h2>Recent books</h2>
+                <input type="text" placeholder="Search" class="search-bar">
+                <a href="loginpage.html" class="login-btn">login</a>
+            </div>
+            <marquee behavior="scroll" direction="left" scrollamount="5" onmouseover="this.stop()" onmouseout="this.start()">
+                Explore our most recent books to enhance your knowledge, boost your
+                skills or simply enjoy a great story.
+            </marquee>
+        </div>
+        <div class="book-container">
+            <div class="books-heading">
+                <h1>Programming books</h1>
+            </div>
+            <div class="book-card">
+                <img src="rahul send/AI2.jpg" alt="" />
+                <h3>AI & Machine learning</h3>
+                <p>Dr. s. Nithyanantham</p>
+                <p>P. Krishna sankar</p>
+                <p>S. Arun prasath</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 473</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="rahul send/c++.jpg" alt="" />
+                <h3>C++ Programming language</h3>
+                <p>Bjarne Stroustrup</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 287</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="rahul send/cloud.jpg" alt="" />
+                <h3>Cloud computing</h3>
+                <p>Dr. U.S. Pandey</p>
+                <p>Dr. Kavita chaudhary</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 271</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="rahul send/data sci.jpg" alt="" />
+                <h3>Introduction to data sci.</h3>
+                <p>Dr. Sushil Dohare</p>
+                <p>Dr. v selvaKumar</p>
+                <p>Sachin raval</p>
+                <p>Dr. Sumegh shrikant Tharewal</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 449</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="rahul send/DSA.jpg" alt="" />
+                <h3>Data structure and algorithm</h3>
+                <p>narsimha karumanchi</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 638</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="rahul send/html.jpg" alt="" />
+                <h3>HTML, CSS & JavaScript</h3>
+                <p>Laura lemay</p>
+                <p>Rafe colburn</p>
+                <p>Jennifer kyrnin</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 593</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="rahul send/HTML2.jpg" alt="" />
+                <h3>Beginners guide to HTML</h3>
+                <p>Michael gabriel's</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 599</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="rahul send/it system.jpg" alt="" />
+                <h3>Introduction to IT system</h3>
+                <p>J.B. Patel</p>
+                <p>Naresh A. Patel</p>
+                <p>Mithes Thakore</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+
+                        <!----------=========   HISTORY   =========--------->
+
+            <div class="books-heading">
+                <h1>Histoical books</h1>
+            </div>
+            <div class="book-card">
+                <img src="history/ancient.jpg" alt="" />
+                <h3>ancient indian history</h3>
+                <p>Dr. Sunil saxena</p>
+                <p>P. Krishna sankar</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="history/bhagat.jpg" alt="" />
+                <h3>bhagat singh</h3>
+                <p>chaman lal</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="history/bhimraw.jpg" alt="" />
+                <h3>babashaheb ambedkar</h3>
+                <p>amar chitra katha</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="history/experiment hindi.jpg" alt="" />
+                <h3>My experiment with truth</h3>
+                <p>m.k.gandhi</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="history/patel.jpg" alt="" />
+                <h3>sardar vallabhbhai patel</h3>
+                <p>jai dav hassija vanprasthi</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="history/feedom.jpg" alt="" />
+                <h3>freedom fighters</h3>
+                <p>v. p. gupta</p>
+                <p>mohini gupta</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="history/Rn T.jpg" alt="" />
+                <h3>the home and the world</h3>
+                <p>rabindranath tagore</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="history/lakshmi.jpg" alt="" />
+                <h3>freedom fighters of india</h3>
+                <p>pratibha sinha</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+
+
+                    <!--------------  others book   --------------->
+
+
+            <div class="books-heading">
+                <h1>Other books</h1>
+            </div>
+            <div class="book-card">
+                <img src="others/arithmetic.jpg" alt="" />
+                <h3>arithmetic</h3>
+                <p>anil chaudhary sir</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="others/einstein.jpg" alt="" />
+                <h3>einstein</h3>
+                <p>walter isaacson</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="others/gaban.jpg" alt="" />
+                <h3>gaban</h3>
+                <p>premchand</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="others/gk.jpg" alt="" />
+                <h3>general knowledge</h3>
+                <p>khan sir</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="others/kafan.jpg" alt="" />
+                <h3>kafan</h3>
+                <p>premchand</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="others/rangbhumi.jpg" alt="" />
+                <h3>rangbhumi</h3>
+                <p>premchand</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="others/sipahi.jpg" alt="" />
+                <h3>sipahi</h3>
+                <p>khan sir</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+            <div class="book-card">
+                <img src="others/gitanjali.jpg" alt="" />
+                <h3>gitanjali</h3>
+                <p>rabindranath tagore</p>
+                <div class="book-btn">
+                    <button class="btn cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to cart
+                    </button>
+                    <a href="" class="btn price-btn"><i class="fa-solid fa-indian-rupee-sign"></i> 699</a>
+                </div>
+            </div>
+        </div>
+        <section id="library" class="library-section">
+            <h2>Our Library</h2>
+            <p>
+                Welcome to our digital library! We offer a wide collection of books
+                across various categories including Programming, Storytelling,
+                Historical works, Exam Preparation, and more. Whether you’re looking to
+                upgrade your coding skills, dive into a historical journey, or simply
+                enjoy a good story — our library is here for you.
+            </p>
+            <div class="library-categories">
+                <ul>
+                <li>
+                    <i class="fa-solid fa-book"></i> Programming Books (C++, Java,
+                    Python, AI)
+                </li>
+                <li>
+                    <i class="fa-solid fa-book-open-reader"></i> Story Books (Short
+                    stories, Fiction, Biographies)
+                </li>
+                <li>
+                    <i class="fa-solid fa-landmark"></i> Historical Books (Indian &
+                    World History)
+                </li>
+                <li>
+                    <i class="fa-solid fa-book-copy"></i> Competitive Exam Books (SSC,
+                    UPSC, Bihar Police, etc.)
+                </li>
+                <li>
+                    <i class="fa-solid fa-globe"></i> General Knowledge & Current
+                    Affairs
+                </li>
+                </ul>
+            </div>
+        </section>
+        <div class="publication" id="publication">
+            <h2>Our Latest Publications</h2>
+            <p>Discover our most recent eBook releases, carefully selected to enhance your knowledge and ignite your imagination.</p>
+        `   <ul>
+                <li><strong>Mastering Python</strong> – A complete beginner to advanced guide for Python programming.</li>
+                <li><strong>The Art of Fiction</strong> – A unique collection of short stories that explore modern life.</li>
+                <li><strong>Data Science Basics</strong> – Learn data analysis, visualization, and beginner machine learning.</li>
+                <li><strong>Web Development Essentials</strong> – HTML, CSS, and JavaScript made simple.</li>
+            </ul>
+            <div class="upload-section">
+                <h3>Want to Publish Your Own Book?</h3>
+                <p>Share your knowledge or creativity with the world. Submit your eBook and get featured on our platform.</p>
+                <button>Upload Your Book</button>
+            </div>
+        </div>
+
+            <!---------------------   FOOTER   ----------------------->
+
+        <section class="creators-section">
+            <h2>Meet the Creators</h2>
+            <div class="creator-container">
+                <div class="creator-card">
+                    <img src="creator/rahul.jpg" alt="">
+                    <h3>Rahul Kumar</h3>
+                </div>
+
+                <div class="creator-card">
+                    <img src="creator/yuvi.jpg" alt="">
+                    <h3>yuvraj kumar</h3>
+                </div>
+                
+                <div class="creator-card">
+                    <img src="creator/aditya.jpg" alt="">
+                    <h3>aditya kumar</h3>
+                </div>
+
+                <div class="creator-card">
+                    <img src="creator/shubham.jpg" alt="">
+                    <h3>shubham kumar</h3>
+                </div>
+
+                <div class="creator-card">
+                    <img src="creator/1.jpg" alt="">
+                    <h3>ankit raj saxena</h3>
+                </div>
+            </div>
+        </section>
+    
+            <!---------------------   FOOTER   ----------------------->
+        <footer class="site-footer">
+            <div class="footer-container">
+                <div class="footer-column" id="about">
+                    <h4>About Us</h4>
+                    <p>
+                        We are an online book platform offering a diverse range of books
+                        including programming, stories, history, and much more. Whether
+                        you're a student, reader, or knowledge seeker — there's something
+                        here for everyone.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column" id="contact">
+                    <h4>Contact</h4>
+                    <p>Email: meankitrajsaxena@gmail.com</p>
+                    <p>Phone: +91 9263466623</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 eBook Store. All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>

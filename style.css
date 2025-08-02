@@ -1,0 +1,524 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 15px;
+}
+::-webkit-scrollbar-track{
+    border-radius: 3px;
+    background-color: rgb(207, 201, 201);
+}
+::-webkit-scrollbar-thumb{
+    
+    background-color: #ffc600;
+}
+.upper{
+    height: 8px;
+    width: 100%;
+    background-color: blue;
+}
+nav{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(241, 235, 235);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 10px 0px 20px;
+    box-shadow: 0px 3px 5px grey;
+    
+}
+nav .logo img{
+    filter: drop-shadow(1px 1px 2px red);
+    cursor: pointer;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav ul li{
+    margin: 0px 5px;
+}
+nav ul li a{
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: red;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 8px 10px;
+    font-family: cambria;
+    text-transform: capitalize;     
+}
+nav ul li i{
+    font-size: 20px;
+}
+nav ul li a:hover{
+    background: crimson;
+    color: white;
+    transition: all 0.5s ease;
+}
+nav ul li a.active{
+    background: crimson;
+    color: white;
+}
+nav .menu-btn i{
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    display: none;   
+}
+#click{
+    display: none;
+}
+
+
+                    /**********RESPONSIVE NAVBAR***********/
+
+
+@media(max-width: 750px){
+    
+    nav ul{
+        position: fixed;
+        z-index: 10;
+        top: 0;
+        left: -100%;
+        height: 100vh;
+        width: 50%;
+        display: block;
+        text-align: center;
+        transition: all 1s ease;
+        background-color: black;
+        
+    }
+    .move marquee{
+        z-index: 1;
+        
+    }
+    #click:checked ~ .menu-btn i::before{
+        content: "\f00d";
+        color: white;
+        background-color: red;
+        border: 4px solid red;
+        border-radius: 100%;
+        padding: 3px;
+    }
+    #click:checked~ul{
+        left: 0%;
+    }
+    
+    nav ul li{
+        margin: 40px 0;
+        
+    }
+    nav ul li a{
+        font-size: 20px;
+        color: white;
+        transition: 0.5s;
+    }
+    nav ul li a:hover{
+        background: white;
+        color: black;
+        text-shadow: 0.5px 0.5px 0.5px red;
+        box-shadow: 0px 2px 25px 0.5px red;
+    }
+    nav ul li a.active{
+        background: red;
+        color: cyan;
+        box-shadow: 0px 2px 25px 0.5px;
+    }
+    nav .menu-btn i{
+        display: block;
+        padding-right: 20px;   
+    }
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-column {
+        margin-bottom: 20px;
+    }
+}
+@media(max-width: 640px){
+    .upload-section button{
+        width: 100%;
+        max-width: 300px;
+    }
+    .creator-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .button-bar{
+        flex-direction: column;
+        gap: 10;
+        
+    }
+    .search-bar, .login-btn,h2{
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    .button-bar h2{
+        text-align: center;
+    }           
+}
+
+/********************   SECTION   ********************/
+
+
+.section{
+    background-image: url(books/4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 280px;
+    width: 100%;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 10px;
+    
+}
+.section .para{
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 1.5px;
+
+
+}
+.section .para span{
+    color: red;
+    font-size: 100px;
+    
+}
+.move{
+    padding: 20px;
+}
+.move h2{
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: capitalize;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    letter-spacing: 1px;
+}
+.move marquee{
+    font-size: 23px;
+    font-weight: 600;
+    color: red;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+    word-spacing: 10px;
+}
+.button-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 20px;
+}
+.button-bar .search-bar{
+    padding: 5px;
+    font-size: 18px;
+    background-color: transparent;
+    border-radius: 7px;
+    letter-spacing: 1px;
+}
+.button-bar .search-bar:focus{
+    outline: none;
+}
+.button-bar .search-bar::placeholder{
+    color: black;
+    opacity: 0.6;
+}
+.button-bar .login-btn{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    background-color: red;
+    border-radius: 5px;
+    padding: 5px;
+    text-transform: capitalize;
+    transition: 0.5s;
+    text-align: center;
+    box-shadow: 2px 2px 5px rgb(121, 47, 47);
+}
+.button-bar .login-btn:hover{
+    background-color: rgb(203, 8, 8);
+    color: white;
+    
+}
+.book-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    
+}
+.book-card{
+    background-color: #fff;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.52);
+    margin-bottom: 10px;
+    padding: 22px;
+}
+.book-card:hover{
+    cursor: pointer;
+    transform: scale(1.04);
+}
+.book-card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.book-card h3{
+    margin: 10px 0 5px;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+.book-card p{
+    color: #666;
+    font-size: 10px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    margin: 10px;
+    text-transform: uppercase;
+}
+.book-btn{
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.book-container .books-heading{
+    text-align: center;
+    width: 100%;
+}
+
+.btn{
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s ease;
+    letter-spacing: 0.5px;
+}
+.btn:active{
+    transform: scale(1.1);
+}
+.price-btn{
+    background-color: #28a745;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    padding: 8px 6px;
+    letter-spacing: 0.7px;
+}
+.price-btn:hover{
+    background-color: #215721;
+}
+.cart-btn{
+    background-color: #007bff;
+    color: #fff;
+    padding: 8px 6px;
+}
+.cart-btn:hover{
+    background-color: #134172;
+}
+.book-btn i{
+    font-size: 18px;
+}
+.library-section {
+  padding: 50px 20px;
+  background-color: #eee7e7;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.library-section h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.library-section p {
+  font-size: 16px;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.library-categories ul {
+  list-style-type: none;
+  padding: 0;
+  font-size: 16px;
+}
+
+.library-categories li {
+  margin: 10px 0;
+  color: #444;
+}
+.site-footer {
+  background-color: #222;
+  color: #eee;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+.publication {
+    width: 80%;
+    margin: 10px auto;
+    padding: 30px;
+    background-color: rgb(242, 238, 238);
+    box-shadow: 0 0 10px rgba(200,100,150,0.5);
+    border-radius: 10px;
+}
+.publication h2 {
+    color: #cc0000;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.publication p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333333;
+    text-align: center;
+}
+.publication ul {
+    margin-top: 20px;
+    list-style: none;
+    padding-left: 0;
+}
+.publication ul li {
+    background: #f1f1f1;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid #cc0000;
+}
+.publication .upload-section {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+.upload-section button {
+    background-color: #cc0000;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+.upload-section button:active{
+    transform: scale(1.02);
+}
+.upload-section button:hover {
+    background-color: #990000;
+}
+.creators-section {
+  padding: 50px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.creators-section h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 40px;
+}
+
+.creator-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.creator-card {
+  background-color: black;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 250px;
+  box-shadow: 0 0 10px rgba(55, 255, 0, 0.5);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.creator-card:hover {
+  transform: scale(1.1);
+}
+
+.creator-card img {
+  width: 120px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.creator-card h3 {
+  text-transform: capitalize;
+  margin-bottom: 10px;
+  color: chartreuse;
+}
+
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px;
+}
+
+.footer-column h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.footer-column ul li a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
